@@ -12,25 +12,25 @@ keywords = ["docker", "tui", "cli", "process-manager", "logs"]
 categories = ["command-line-utilities", "development-tools"]
 
 [dependencies]
-bollard = "0.20.1"
+bollard = "0.22.0"
 copypasta = "0.10.2"
 copypasta-ext = "0.4.4"
 crossterm = "0.29.0"
 futures-util = "0.3"
 ratatui = { version = "0.30.2", features=["macros"] }
-regex = "1.10.0"
+regex = "1.13"
 serde = { version = "1.0", features = ["derive"] }
-toml = "0.8.0"
-dirs = "5.0.0"
+toml = "1.2"
+dirs = "7.0.0"
 tailspin = "5.5.0"
-ansi-to-tui = "8.0.1"
+ansi-to-tui = "9.0.0"
 tokio = { version = "1.0", features = ["rt", "rt-multi-thread"] }
-tachyonfx = "0.25.0"
+tachyonfx = "0.25.3"
 chrono = "0.4"
 
 [dev-dependencies]
-insta = "1.43.1"
-mockall = "0.13.1"
+insta = "1.49.0"
+mockall = "0.15.0"
 
 # `cfg(kani)` is set by the Kani model checker, which is not part of the stable
 # toolchain. Declaring it here keeps `cargo clippy -- -D warnings` from failing
