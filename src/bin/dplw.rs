@@ -63,7 +63,7 @@ fn main() -> Result<(), io::Error> {
     }
 }
 
-fn run_app<B: Backend>(
+fn run_app<B: Backend<Error = io::Error>>(
     terminal: &mut Terminal<B>,
     log_manager: &mut DockerLogManager,
     config: &Config,

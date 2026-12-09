@@ -18,7 +18,7 @@ use crate::shared::display::log_view::{render_log_view, LogLevel, LogView};
 use crate::shared::docker::docker_log_watcher::DockerLogManager;
 use crate::shared::input::input_watcher::InputWatcher;
 
-pub fn run_app<B: Backend>(
+pub fn run_app<B: Backend<Error = io::Error>>(
     terminal: &mut Terminal<B>,
     log_manager: &mut DockerLogManager,
 ) -> Result<(), io::Error> {
