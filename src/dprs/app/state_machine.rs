@@ -544,7 +544,7 @@ impl AppState {
         }
 
         if let Some(current) = self.list_state.selected() {
-            let new_pos = current.saturating_sub(container_count / 2).max(0);
+            let new_pos = current.saturating_sub(container_count / 2);
             self.list_state.select(Some(new_pos));
             self.table_state.select(Some(new_pos));
             if let Some(ref mut selection) = self.visual_selection {
